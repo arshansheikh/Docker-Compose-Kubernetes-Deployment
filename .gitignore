@@ -1,45 +1,22 @@
-# Ignore Python cache and virtual environments
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-env/
-venv/
-ENV/
-
-# Ignore node modules
-node_modules/
-
-# Ignore Mac system files
-.DS_Store
-
-# Ignore Docker volumes and backup directories
-db_data/
-web_data/
-app_data/
-db_backup/
-Docker-backed/
-docker-backered/
-
-# Ignore log files
-*.log
-
-# Ignore IDE/editor settings
-.vscode/
-.idea/
-*.swp
-
-# Ignore build artifacts
-dist/
-build/
-target/
-
-# Ignore environment files
+# Environment variables
 .env
 .env.*
+!.env.example
 
-# Ignore coverage reports
-coverage/
-*.cover
+# Maven build files
+target/
 
-# Ignore other system files
+# Docker data
+db_data/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
