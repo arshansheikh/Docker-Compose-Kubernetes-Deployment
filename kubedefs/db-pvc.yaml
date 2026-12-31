@@ -5,7 +5,7 @@ metadata:
   labels:
     app: db01
 spec:
-  storageClassName: standard  # Storage provisioner
+  storageClassName: default  # Storage provisioner
   accessModes:
     - ReadWriteOnce           # Volume attach to one node
   resources:

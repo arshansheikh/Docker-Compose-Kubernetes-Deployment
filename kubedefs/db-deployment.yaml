@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: db01
-          image: digiprofile/db
+          image: arshansheikh/digiprofile-db:v1
           ports:
             - name: db-port
               containerPort: 3306

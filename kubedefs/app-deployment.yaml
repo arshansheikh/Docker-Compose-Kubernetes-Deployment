@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: app01
-          image: digiprofile/app
+          image: arshansheikh/digiprofile-app:v1
           ports:
             - name: app-port
               containerPort: 8080

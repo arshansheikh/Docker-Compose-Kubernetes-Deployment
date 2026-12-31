@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: webserver01
-          image: digiprofile/web
+          image: arshansheikh/digiprofile-web:v1
           ports:
             - name: web-port
               containerPort: 80
