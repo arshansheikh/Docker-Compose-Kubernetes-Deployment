@@ -1,0 +1,17 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: digiprofile-ingress
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: digiprofile.sheikhinfo.xyz
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: webserver01
+                port:
+                  number: 80

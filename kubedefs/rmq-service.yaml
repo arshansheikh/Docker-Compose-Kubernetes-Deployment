@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: rmq01
+spec:
+  ports:
+    - name: rmq-port
+      port: 5672
+      targetPort: rmq-port
+      protocol: TCP
+
+  selector:
+    app: rmq01
+
+  type: ClusterIP

@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: webserver01
+spec:
+  ports:
+    - name: web-port
+      port: 80
+      targetPort: web-port
+      protocol: TCP
+
+  selector:
+    app: webserver01
+
+  type: ClusterIP

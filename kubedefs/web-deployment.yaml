@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: webserver01
+  labels:
+    app: webserver01
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: webserver01
+  template:
+    metadata:
+      labels:
+        app: webserver01
+    spec:
+      containers:
+        - name: webserver01
+          image: digiprofile/web
+          ports:
+            - name: web-port
+              containerPort: 80
+
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "200m"
+              memory: "256Mi"
